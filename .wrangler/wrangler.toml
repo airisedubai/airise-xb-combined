@@ -1,0 +1,8 @@
+name = "airise-combined-xb"
+compatibility_date = "2024-01-01"
+
+[env.production]
+pages_build_output_dir = "."
+routes = [
+  { pattern = "https://*.airise-combined-xb.pages.dev/*", zone_id = "airise-combined-xb" }
+]
